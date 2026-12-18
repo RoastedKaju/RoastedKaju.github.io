@@ -2,7 +2,7 @@
 body {
     margin: 0;
     font-family: "consolas", sans-serif;
-    background-color: #212830;
+    background-color: #242424;
     color: #f5f5f5;
     display: flex;
 }
@@ -26,14 +26,14 @@ main section {
 /* Sidebar */
 .sidebar {
     width: 200px;
-    background-color: #151B23;
+    background-color: #333333;
     padding: 20px;
     position: fixed;
     height: 100%;
 }
 
 .sidebar h2 {
-    color: #F05A2B;
+    color: #d48f3f;
 }
 
 .sidebar ul {
@@ -62,7 +62,7 @@ main section {
 }
 
 .sidebar li:hover::before {
-    border-left-color: #F05A2B;
+    border-left-color: #d48f3f;
 }
 
 .sidebar a {
@@ -71,11 +71,11 @@ main section {
 }
 
 .sidebar a:hover {
-    color: #F05A2B;
+    color: #d48f3f;
 }
 
 .sidebar a.active {
-    color: #F05A2B;
+    color: #d48f3f;
 }
 
 /* Highlights */
@@ -93,7 +93,7 @@ main section {
     display: flex;
     flex-direction: column;
 
-    border: 2px solid #F05A2B;
+    border: 2px solid #d48f3f;
     overflow: hidden;
 }
 
@@ -124,7 +124,7 @@ main section {
 /* Footer */
 .highlight-card .footer {
     display: flex;
-    background: #F05A2B;
+    background: #d48f3f;
     color: white;
     font-size: 0.9rem;
     font-weight: bold;
